@@ -1,0 +1,14 @@
+# Ignorar carpeta de entorno virtual
+venv/
+.venv/
+env/
+
+# Ignorar archivos compilados de Python
+__pycache__/
+*.pyc
+
+# Ignorar archivos de configuración de VS Code
+.vscode/
+
+# Ignorar base de datos local (aunque no se usa SQlite).
+*.db
